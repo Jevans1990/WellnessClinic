@@ -1,0 +1,23 @@
+@charset "utf-8";
+.bg-fullscreen {
+	background-image: url("../images/ally-griffin-q8duh_mq0hc-unsplash.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	min-height: 100vh;
+	width: 100%
+}
+.jumbotron {
+	background-color: transparent;
+}
+.footer {
+	position: fixed;
+	bottom: 0;
+	width: 100%;
+	color: #EFECE7;
+}
+
+.figure img {
+ 	max-height: 75%;
+	max-width: 75%;	
+}
